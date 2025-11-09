@@ -1,0 +1,3 @@
+/home/orangepi/work/lesson/chapter6/build/CMakeFiles/app.dir
+/home/orangepi/work/lesson/chapter6/build/CMakeFiles/edit_cache.dir
+/home/orangepi/work/lesson/chapter6/build/CMakeFiles/rebuild_cache.dir
