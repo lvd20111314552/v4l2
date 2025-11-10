@@ -1,6 +1,6 @@
 CMakeFiles/app.dir/main.cpp.o: \
- /home/orangepi/work/lesson/chapter6/main.cpp /usr/include/stdc-predef.h \
- /usr/include/stdio.h \
+ /home/orangepi/work/lesson/chapter6/v4l2/main.cpp \
+ /usr/include/stdc-predef.h /usr/include/stdio.h \
  /usr/include/aarch64-linux-gnu/bits/libc-header-start.h \
  /usr/include/features.h /usr/include/features-time64.h \
  /usr/include/aarch64-linux-gnu/bits/wordsize.h \
@@ -182,4 +182,6 @@ CMakeFiles/app.dir/main.cpp.o: \
  /usr/include/aarch64-linux-gnu/bits/mman.h \
  /usr/include/aarch64-linux-gnu/bits/mman-map-flags-generic.h \
  /usr/include/aarch64-linux-gnu/bits/mman-linux.h \
- /usr/include/aarch64-linux-gnu/bits/mman-shared.h
+ /usr/include/aarch64-linux-gnu/bits/mman-shared.h \
+ /usr/include/aarch64-linux-gnu/sys/poll.h \
+ /usr/include/aarch64-linux-gnu/bits/poll.h

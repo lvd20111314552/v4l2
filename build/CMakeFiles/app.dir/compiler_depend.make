@@ -227,8 +227,14 @@ CMakeFiles/app.dir/main.cpp.o: ../main.cpp \
   /usr/include/aarch64-linux-gnu/bits/mman.h \
   /usr/include/aarch64-linux-gnu/bits/mman-map-flags-generic.h \
   /usr/include/aarch64-linux-gnu/bits/mman-linux.h \
-  /usr/include/aarch64-linux-gnu/bits/mman-shared.h
+  /usr/include/aarch64-linux-gnu/bits/mman-shared.h \
+  /usr/include/aarch64-linux-gnu/sys/poll.h \
+  /usr/include/aarch64-linux-gnu/bits/poll.h
 
+
+/usr/include/aarch64-linux-gnu/bits/poll.h:
+
+/usr/include/aarch64-linux-gnu/sys/poll.h:
 
 /usr/include/aarch64-linux-gnu/bits/mman-map-flags-generic.h:
 
